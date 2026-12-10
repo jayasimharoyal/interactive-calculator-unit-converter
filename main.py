@@ -20,8 +20,8 @@ while True:
         
 
     elif choice == "3":
-        print("Opening Currency Converter...")
-        # Currency converter module
+        currency_converter.run_currency_converter()
+        
 
     elif choice == "4":
         print("Thank you!")
