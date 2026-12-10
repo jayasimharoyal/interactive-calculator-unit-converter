@@ -13,11 +13,11 @@ while True:
 
     if choice == "1":
         calculator_numpy.run_calculator()
-        # Calculator module
+        
 
     elif choice == "2":
-        print("Opening Unit Converter...")
-        # Unit converter module
+        unit_converter.run_unit_converter()
+        
 
     elif choice == "3":
         print("Opening Currency Converter...")
