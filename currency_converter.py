@@ -35,4 +35,3 @@ def run_currency_converter():
 
     except ValueError:
         print("Invalid amount. Please enter a number.")
-run_currency_converter()
