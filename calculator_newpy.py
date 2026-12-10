@@ -32,4 +32,4 @@ def run_calculator():
 
     except ValueError:
         print("Invalid input. Please enter numbers only.")
-run_calculator()
+
