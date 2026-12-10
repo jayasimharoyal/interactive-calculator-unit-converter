@@ -12,7 +12,7 @@ while True:
     choice = input("Enter your choice: ")
 
     if choice == "1":
-        print("Opening Calculator...")
+        calculator_numpy.run_calculator()
         # Calculator module
 
     elif choice == "2":
